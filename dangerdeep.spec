@@ -34,8 +34,8 @@ knowledge of physics allows. It's current state is ALPHA, but it is playable.
 
 %prep
 %setup -q 
-%patch0 -p1
-%patch1 -p1
+%patch 0 -p1
+%patch 1 -p1
 
 %build
 # (tpg) parallel build
